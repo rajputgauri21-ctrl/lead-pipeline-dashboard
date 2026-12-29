@@ -2,6 +2,8 @@
 
 A dashboard that turns a shared sales lead sheet into a clear weekly picture, and writes the reminder emails that keep the sheet up to date.
 
+**[Open the live demo](https://lead-pipeline-dashboard-sigma.vercel.app)**
+
 **This is a demo. Every company, person, email address and number in it is invented.** No real data is used, nothing is sent, and any edit you make stays in your own browser.
 
 ## The problem
